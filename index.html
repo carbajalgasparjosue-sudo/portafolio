@@ -43,6 +43,19 @@ body { background: #f8fafc; color: #0f172a; }
     <a href="#stack" class="hover:text-slate-900 transition-colors">Stack</a>
     <a href="#contacto" class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors">Contacto</a>
   </nav>
+  
+  <!-- Botón Menú Móvil -->
+  <button id="mobile-menu-btn" class="md:hidden text-slate-600 text-2xl p-2 hover:bg-slate-100 rounded-lg transition-colors">
+    <i class="fa-solid fa-bars"></i>
+  </button>
+</div>
+
+<!-- Menú Móvil Desplegable -->
+<div id="mobile-menu" class="hidden md:hidden bg-white border-b border-slate-200 px-6 py-6 flex-col gap-6 shadow-xl absolute w-full left-0 top-[64px] z-40">
+  <a href="#proyectos" class="mobile-link text-base font-semibold text-slate-700 hover:text-blue-600 transition-colors">Proyectos</a>
+  <a href="#servicios" class="mobile-link text-base font-semibold text-slate-700 hover:text-blue-600 transition-colors">Servicios</a>
+  <a href="#stack" class="mobile-link text-base font-semibold text-slate-700 hover:text-blue-600 transition-colors">Stack</a>
+  <a href="#contacto" class="mobile-link text-base font-semibold text-blue-600">Contacto</a>
 </div>
 </header>
 
@@ -121,17 +134,17 @@ body { background: #f8fafc; color: #0f172a; }
 <div class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-all">
   <div class="relative bg-slate-100 border-b border-slate-200">
     <div class="img-carousel flex overflow-x-auto gap-0" id="lis-carousel">
-      <img src="images/LIS/2_dashboard.png" alt="LIS Dashboard" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
-      <img src="images/LIS/1_login.png" alt="LIS Login" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
-      <img src="images/LIS/3_orders.png" alt="LIS Órdenes" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
-      <img src="images/LIS/4_patients.png" alt="LIS Pacientes" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
-      <img src="images/LIS/5_results.png" alt="LIS Resultados" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
-      <img src="images/LIS/6_catalog.png" alt="LIS Catálogo" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
-      <img src="images/LIS/7_worklists.png" alt="LIS Worklists" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/LIS/2_dashboard.png" alt="LIS Dashboard" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/LIS/1_login.png" alt="LIS Login" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/LIS/3_orders.png" alt="LIS Órdenes" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/LIS/4_patients.png" alt="LIS Pacientes" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/LIS/5_results.png" alt="LIS Resultados" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/LIS/6_catalog.png" alt="LIS Catálogo" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/LIS/7_worklists.png" alt="LIS Worklists" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
     </div>
     <!-- Arrows -->
-    <button onclick="goToSlide('lis-carousel','prev')" class="absolute left-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-left"></i></button>
-    <button onclick="goToSlide('lis-carousel','next')" class="absolute right-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-right"></i></button>
+    <button onclick="goToSlide('lis-carousel','prev')" class="absolute left-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-left"></i></button>
+    <button onclick="goToSlide('lis-carousel','next')" class="absolute right-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-right"></i></button>
     <!-- Dots -->
     <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10 carousel-dots" data-carousel="lis-carousel"></div>
     <!-- Badges -->
@@ -181,12 +194,12 @@ body { background: #f8fafc; color: #0f172a; }
 <div class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-all">
   <div class="relative bg-slate-100 border-b border-slate-200">
     <div class="img-carousel flex overflow-x-auto gap-0" id="infouni-carousel">
-      <img src="images/infouni/1_dashboard.png" alt="INFOUNI Dashboard" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
-      <img src="images/infouni/2_certificado.png" alt="INFOUNI Certificado" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
-      <img src="images/infouni/3_registro.png" alt="INFOUNI Registro" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/infouni/1_dashboard.png" alt="INFOUNI Dashboard" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/infouni/2_certificado.png" alt="INFOUNI Certificado" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/infouni/3_registro.png" alt="INFOUNI Registro" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
     </div>
-    <button onclick="goToSlide('infouni-carousel','prev')" class="absolute left-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-left"></i></button>
-    <button onclick="goToSlide('infouni-carousel','next')" class="absolute right-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-right"></i></button>
+    <button onclick="goToSlide('infouni-carousel','prev')" class="absolute left-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-left"></i></button>
+    <button onclick="goToSlide('infouni-carousel','next')" class="absolute right-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-right"></i></button>
     <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10 carousel-dots" data-carousel="infouni-carousel"></div>
     <div class="absolute top-4 left-4 z-10">
       <span class="px-3 py-1 bg-white/90 shadow-sm text-slate-700 text-xs font-semibold rounded-full">Universidad Nacional de Ingeniería</span>
@@ -232,12 +245,12 @@ body { background: #f8fafc; color: #0f172a; }
 <div class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-all">
   <div class="relative bg-slate-100 border-b border-slate-200">
     <div class="img-carousel flex overflow-x-auto gap-0" id="mmorpg-carousel">
-      <img src="images/mmorpg/1.PNG" alt="MMORPG 1" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
-      <img src="images/mmorpg/2.PNG" alt="MMORPG 2" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
-      <img src="images/mmorpg/3.PNG" alt="MMORPG 3" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/mmorpg/1.PNG" alt="MMORPG 1" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/mmorpg/2.PNG" alt="MMORPG 2" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/mmorpg/3.PNG" alt="MMORPG 3" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
     </div>
-    <button onclick="goToSlide('mmorpg-carousel','prev')" class="absolute left-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-left"></i></button>
-    <button onclick="goToSlide('mmorpg-carousel','next')" class="absolute right-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-right"></i></button>
+    <button onclick="goToSlide('mmorpg-carousel','prev')" class="absolute left-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-left"></i></button>
+    <button onclick="goToSlide('mmorpg-carousel','next')" class="absolute right-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-right"></i></button>
     <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10 carousel-dots" data-carousel="mmorpg-carousel"></div>
     <div class="absolute top-4 left-4 z-10">
       <span class="px-3 py-1 bg-white/90 shadow-sm text-slate-700 text-xs font-semibold rounded-full">Modernización de Arquitectura</span>
@@ -279,12 +292,12 @@ body { background: #f8fafc; color: #0f172a; }
 <div class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-all">
   <div class="relative bg-slate-100 border-b border-slate-200">
     <div class="img-carousel flex overflow-x-auto gap-0" id="helpdesk-carousel">
-      <img src="images/helpdesk/1_tickets.png" alt="Helpdesk Tickets" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
-      <img src="images/helpdesk/2_nuevo_ticket.png" alt="Helpdesk Nuevo" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
-      <img src="images/helpdesk/3_detalle.png" alt="Helpdesk Detalle" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/helpdesk/1_tickets.png" alt="Helpdesk Tickets" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/helpdesk/2_nuevo_ticket.png" alt="Helpdesk Nuevo" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/helpdesk/3_detalle.png" alt="Helpdesk Detalle" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
     </div>
-    <button onclick="goToSlide('helpdesk-carousel','prev')" class="absolute left-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-left"></i></button>
-    <button onclick="goToSlide('helpdesk-carousel','next')" class="absolute right-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-right"></i></button>
+    <button onclick="goToSlide('helpdesk-carousel','prev')" class="absolute left-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-left"></i></button>
+    <button onclick="goToSlide('helpdesk-carousel','next')" class="absolute right-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-right"></i></button>
     <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10 carousel-dots" data-carousel="helpdesk-carousel"></div>
     <div class="absolute top-4 left-4 z-10">
       <span class="px-3 py-1 bg-white/90 shadow-sm text-slate-700 text-xs font-semibold rounded-full">Mesa de Ayuda</span>
@@ -325,12 +338,12 @@ body { background: #f8fafc; color: #0f172a; }
 <div class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-all">
   <div class="relative bg-slate-100 border-b border-slate-200">
     <div class="img-carousel flex overflow-x-auto gap-0" id="biblioteca-carousel">
-      <img src="images/biblioteca/1_prestamos.png" alt="Biblioteca Préstamos" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
-      <img src="images/biblioteca/2_catalogo.png" alt="Biblioteca Catálogo" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
-      <img src="images/biblioteca/3_lectores.png" alt="Biblioteca Lectores" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/biblioteca/1_prestamos.png" alt="Biblioteca Préstamos" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/biblioteca/2_catalogo.png" alt="Biblioteca Catálogo" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/biblioteca/3_lectores.png" alt="Biblioteca Lectores" class="w-full flex-shrink-0 h-[220px] md:h-[340px] object-cover cursor-pointer zoomable-img">
     </div>
-    <button onclick="goToSlide('biblioteca-carousel','prev')" class="absolute left-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-left"></i></button>
-    <button onclick="goToSlide('biblioteca-carousel','next')" class="absolute right-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-right"></i></button>
+    <button onclick="goToSlide('biblioteca-carousel','prev')" class="absolute left-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-left"></i></button>
+    <button onclick="goToSlide('biblioteca-carousel','next')" class="absolute right-4 top-1/2 -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-right"></i></button>
     <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10 carousel-dots" data-carousel="biblioteca-carousel"></div>
     <div class="absolute top-4 left-4 z-10">
       <span class="px-3 py-1 bg-white/90 shadow-sm text-slate-700 text-xs font-semibold rounded-full">Gestor de Inventario</span>
@@ -531,4 +544,20 @@ const obs = new IntersectionObserver((entries) => {
   entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
 }, { threshold: 0.1 });
 document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+
+// --- Menu Movil ---
+const mobBtn = document.getElementById('mobile-menu-btn');
+const mobMenu = document.getElementById('mobile-menu');
+if(mobBtn && mobMenu) {
+  mobBtn.addEventListener('click', () => {
+    mobMenu.classList.toggle('hidden');
+    mobMenu.classList.toggle('flex');
+  });
+  document.querySelectorAll('.mobile-link').forEach(link => {
+    link.addEventListener('click', () => {
+      mobMenu.classList.add('hidden');
+      mobMenu.classList.remove('flex');
+    });
+  });
+}
 </script>
