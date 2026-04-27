@@ -1,0 +1,534 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Josue Carbajal Gaspar — Arquitecto de Soluciones TI</title>
+<meta name="description" content="Ingeniero de Software especializado en arquitectura de soluciones empresariales, sistemas B2B y modernización de infraestructura crítica.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+<script src="https://cdn.tailwindcss.com"></script>
+<script>
+tailwind.config = {
+  theme: {
+    extend: {
+      fontFamily: { sans: ['Inter', 'system-ui', 'sans-serif'] },
+    }
+  }
+}
+</script>
+<style>
+body { background: #f8fafc; color: #0f172a; }
+.hero-grid { background-image: radial-gradient(rgba(30,64,175,0.04) 1px, transparent 1px); background-size: 32px 32px; }
+.fade-in { opacity: 0; transform: translateY(24px); transition: opacity 0.7s ease, transform 0.7s ease; }
+.fade-in.visible { opacity: 1; transform: translateY(0); }
+.img-carousel { scroll-snap-type: x mandatory; -webkit-overflow-scrolling: touch; scrollbar-width: none; }
+.img-carousel::-webkit-scrollbar { display: none; }
+.img-carousel > * { scroll-snap-align: center; }
+@keyframes pulse-dot { 0%,100%{opacity:1} 50%{opacity:.4} }
+.pulse-dot { animation: pulse-dot 2s ease-in-out infinite; }
+</style>
+</head>
+<body class="antialiased">
+
+<!-- NAV -->
+<header class="fixed w-full top-0 z-50 bg-white/80 backdrop-blur-xl border-b border-slate-200">
+<div class="max-w-7xl mx-auto px-6 h-16 flex items-center justify-between">
+  <a href="#" class="text-lg font-bold tracking-tight text-slate-900">JCG<span class="text-blue-600">.</span></a>
+  <nav class="hidden md:flex items-center gap-8 text-[13px] font-medium text-slate-500">
+    <a href="#proyectos" class="hover:text-slate-900 transition-colors">Proyectos</a>
+    <a href="#servicios" class="hover:text-slate-900 transition-colors">Servicios</a>
+    <a href="#stack" class="hover:text-slate-900 transition-colors">Stack</a>
+    <a href="#contacto" class="px-4 py-2 bg-blue-600 text-white rounded-lg hover:bg-blue-700 transition-colors">Contacto</a>
+  </nav>
+</div>
+</header>
+
+<!-- HERO -->
+<section class="relative min-h-[85vh] flex items-center hero-grid overflow-hidden bg-slate-50">
+<div class="absolute inset-0 bg-gradient-to-b from-blue-50/80 via-transparent to-transparent"></div>
+<div class="absolute top-0 right-0 w-[600px] h-[600px] bg-blue-100/40 rounded-full blur-[120px] -translate-y-1/2 translate-x-1/3"></div>
+
+<div class="relative max-w-7xl mx-auto px-6 pt-32 pb-24 w-full">
+<div class="grid lg:grid-cols-2 gap-16 items-center">
+
+  <div class="fade-in">
+    <div class="inline-flex items-center gap-2 px-3 py-1.5 bg-blue-50 border border-blue-200 rounded-full mb-8">
+      <span class="w-2 h-2 bg-emerald-500 rounded-full pulse-dot"></span>
+      <span class="text-xs font-medium text-blue-700">Disponible para nuevos proyectos</span>
+    </div>
+    <h1 class="text-4xl sm:text-5xl lg:text-[3.5rem] font-extrabold leading-[1.1] tracking-tight text-slate-900 mb-6">
+      Construyo sistemas que<br><span class="text-blue-600">resuelven problemas reales</span>
+    </h1>
+    <p class="text-lg text-slate-500 leading-relaxed mb-10 max-w-xl">
+      Consultor Tecnológico & Lead Developer. Profesional técnico titulado y estudiante de Ingeniería de Sistemas. Especializado en el desarrollo de sistemas a medida, refactorización de arquitecturas legacy complejas y automatización de procesos para negocios, instituciones y clientes con operaciones reales.
+    </p>
+    <div class="flex flex-wrap gap-4 mb-12">
+      <a href="#proyectos" class="group px-6 py-3.5 bg-blue-600 text-white font-semibold rounded-xl hover:bg-blue-700 transition-all flex items-center gap-2">
+        Ver casos de éxito <i class="fa-solid fa-arrow-right text-sm group-hover:translate-x-1 transition-transform"></i>
+      </a>
+      <a href="#contacto" class="px-6 py-3.5 bg-white text-slate-700 font-medium border border-slate-200 rounded-xl hover:bg-slate-50 transition-all shadow-sm">
+        Agendar consultoría
+      </a>
+    </div>
+    <div class="flex items-center gap-6 text-sm text-slate-500">
+      <div class="flex items-center gap-2"><i class="fa-solid fa-graduation-cap text-blue-600"></i> SENATI · UTP</div>
+      <div class="w-px h-4 bg-slate-300"></div>
+      <div class="flex items-center gap-2"><i class="fa-solid fa-building text-blue-600"></i> Negocios & Instituciones</div>
+    </div>
+  </div>
+
+  <div class="fade-in grid grid-cols-2 gap-4">
+    <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all">
+      <div class="w-9 h-9 rounded-lg bg-blue-50 flex items-center justify-center mb-3"><i class="fa-solid fa-diagram-project text-blue-600"></i></div>
+      <div class="text-lg font-bold text-slate-900 mb-1">+5 Proyectos</div>
+      <div class="text-xs text-slate-500">Sistemas técnicos desarrollados e implementados</div>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all">
+      <div class="w-9 h-9 rounded-lg bg-blue-50 flex items-center justify-center mb-3"><i class="fa-solid fa-code-branch text-blue-600"></i></div>
+      <div class="text-lg font-bold text-slate-900 mb-1">Código Legacy</div>
+      <div class="text-xs text-slate-500">Modernización de sistemas heredados complejos</div>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all">
+      <div class="w-9 h-9 rounded-lg bg-blue-50 flex items-center justify-center mb-3"><i class="fa-solid fa-gears text-blue-600"></i></div>
+      <div class="text-lg font-bold text-slate-900 mb-1">Automatización</div>
+      <div class="text-xs text-slate-500">Procesos manuales convertidos en flujos eficientes</div>
+    </div>
+    <div class="bg-white border border-slate-200 rounded-2xl p-6 shadow-sm hover:shadow-md transition-all">
+      <div class="w-9 h-9 rounded-lg bg-blue-50 flex items-center justify-center mb-3"><i class="fa-solid fa-building text-blue-600"></i></div>
+      <div class="text-lg font-bold text-slate-900 mb-1">Clientes Reales</div>
+      <div class="text-xs text-slate-500">Consultoría y desarrollo para negocios e instituciones</div>
+    </div>
+  </div>
+
+</div>
+</div>
+</section>
+
+<!-- PROYECTOS -->
+<section id="proyectos" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+
+<div class="text-center mb-14 fade-in">
+  <p class="text-sm font-semibold text-blue-600 uppercase tracking-widest mb-4">Casos de Éxito</p>
+  <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Proyectos de impacto empresarial</h2>
+</div>
+
+<!-- PROYECTO 1: LIS -->
+<div class="mb-20 fade-in">
+<div class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-all">
+  <div class="relative bg-slate-100 border-b border-slate-200">
+    <div class="img-carousel flex overflow-x-auto gap-0" id="lis-carousel">
+      <img src="images/LIS/2_dashboard.png" alt="LIS Dashboard" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/LIS/1_login.png" alt="LIS Login" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/LIS/3_orders.png" alt="LIS Órdenes" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/LIS/4_patients.png" alt="LIS Pacientes" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/LIS/5_results.png" alt="LIS Resultados" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/LIS/6_catalog.png" alt="LIS Catálogo" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/LIS/7_worklists.png" alt="LIS Worklists" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+    </div>
+    <!-- Arrows -->
+    <button onclick="goToSlide('lis-carousel','prev')" class="absolute left-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-left"></i></button>
+    <button onclick="goToSlide('lis-carousel','next')" class="absolute right-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-right"></i></button>
+    <!-- Dots -->
+    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10 carousel-dots" data-carousel="lis-carousel"></div>
+    <!-- Badges -->
+    <div class="absolute top-4 left-4 flex gap-2 z-10">
+      <span class="px-3 py-1 bg-blue-600 text-white text-xs font-semibold rounded-full">Socio Tecnológico</span>
+      <span class="px-3 py-1 bg-white/90 shadow-sm text-emerald-700 text-xs font-semibold rounded-full flex items-center gap-1"><span class="w-1.5 h-1.5 bg-emerald-500 rounded-full pulse-dot"></span> En desarrollo</span>
+    </div>
+  </div>
+  <!-- Thumbnails -->
+  <div class="flex gap-2 p-3 bg-slate-50 border-b border-slate-200 overflow-x-auto carousel-thumbs" data-carousel="lis-carousel">
+    <img src="images/LIS/2_dashboard.png" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-blue-600 opacity-100 cursor-pointer flex-shrink-0 transition-all hover:opacity-100">
+    <img src="images/LIS/1_login.png" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-transparent opacity-50 cursor-pointer flex-shrink-0 transition-all hover:opacity-80">
+    <img src="images/LIS/3_orders.png" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-transparent opacity-50 cursor-pointer flex-shrink-0 transition-all hover:opacity-80">
+    <img src="images/LIS/4_patients.png" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-transparent opacity-50 cursor-pointer flex-shrink-0 transition-all hover:opacity-80">
+    <img src="images/LIS/5_results.png" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-transparent opacity-50 cursor-pointer flex-shrink-0 transition-all hover:opacity-80">
+    <img src="images/LIS/6_catalog.png" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-transparent opacity-50 cursor-pointer flex-shrink-0 transition-all hover:opacity-80">
+    <img src="images/LIS/7_worklists.png" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-transparent opacity-50 cursor-pointer flex-shrink-0 transition-all hover:opacity-80">
+  </div>
+  <div class="p-8 lg:p-12">
+    <h3 class="text-2xl font-bold text-slate-900 mb-6">Sistema LIS — Laboratory Information System</h3>
+    <div class="grid md:grid-cols-3 gap-8 mb-8">
+      <div>
+        <h4 class="text-xs font-semibold text-blue-600 uppercase tracking-widest mb-3">Problema</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">Laboratorios clínicos operando con procesos manuales, sin trazabilidad de muestras ni facturación automatizada.</p>
+      </div>
+      <div>
+        <h4 class="text-xs font-semibold text-blue-600 uppercase tracking-widest mb-3">Solución</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">Diseño, arquitectura y desarrollo integral de un sistema corporativo para la gestión operativa y clínica de laboratorios, desde el modelado de BD hasta la interfaz de usuario.</p>
+      </div>
+      <div>
+        <h4 class="text-xs font-semibold text-blue-600 uppercase tracking-widest mb-3">Resultado</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">Optimización completa del flujo de muestras, resultados y facturación. Contrato activo como socio tecnológico.</p>
+      </div>
+    </div>
+    <div class="flex flex-wrap gap-2">
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">Arquitectura de Software</span>
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">Bases de Datos</span>
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">Desarrollo a Medida</span>
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">Soluciones para Salud</span>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- PROYECTO 2: INFOUNI -->
+<div class="mb-20 fade-in">
+<div class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-all">
+  <div class="relative bg-slate-100 border-b border-slate-200">
+    <div class="img-carousel flex overflow-x-auto gap-0" id="infouni-carousel">
+      <img src="images/infouni/1_dashboard.png" alt="INFOUNI Dashboard" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/infouni/2_certificado.png" alt="INFOUNI Certificado" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/infouni/3_registro.png" alt="INFOUNI Registro" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+    </div>
+    <button onclick="goToSlide('infouni-carousel','prev')" class="absolute left-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-left"></i></button>
+    <button onclick="goToSlide('infouni-carousel','next')" class="absolute right-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10 carousel-dots" data-carousel="infouni-carousel"></div>
+    <div class="absolute top-4 left-4 z-10">
+      <span class="px-3 py-1 bg-white/90 shadow-sm text-slate-700 text-xs font-semibold rounded-full">Universidad Nacional de Ingeniería</span>
+    </div>
+  </div>
+  <div class="flex gap-2 p-3 bg-slate-50 border-b border-slate-200 overflow-x-auto carousel-thumbs" data-carousel="infouni-carousel">
+    <img src="images/infouni/1_dashboard.png" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-blue-600 opacity-100 cursor-pointer flex-shrink-0 transition-all hover:opacity-100">
+    <img src="images/infouni/2_certificado.png" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-transparent opacity-50 cursor-pointer flex-shrink-0 transition-all hover:opacity-80">
+    <img src="images/infouni/3_registro.png" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-transparent opacity-50 cursor-pointer flex-shrink-0 transition-all hover:opacity-80">
+  </div>
+  <div class="p-8 lg:p-12">
+    <h3 class="text-2xl font-bold text-slate-900 mb-6">Sistema de Control de Asistencia & Migración de BD</h3>
+    <div class="grid md:grid-cols-3 gap-8 mb-8">
+      <div>
+        <h4 class="text-xs font-semibold text-blue-600 uppercase tracking-widest mb-3">Problema</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">Cuellos de botella por procesos ofimáticos manuales e información inconsistente que generaba pérdidas monetarias en el cálculo de haberes.</p>
+      </div>
+      <div>
+        <h4 class="text-xs font-semibold text-blue-600 uppercase tracking-widest mb-3">Solución</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">Migración completa de base de datos e implementación de sistema escalable con patrón arquitectónico MVC.</p>
+      </div>
+      <div>
+        <h4 class="text-xs font-semibold text-blue-600 uppercase tracking-widest mb-3">Resultado</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">Sistema en producción que reemplazó completamente los procesos manuales del centro de cómputo.</p>
+      </div>
+    </div>
+    <!-- Impacto operativo descriptivo -->
+    <div class="bg-blue-50 border border-blue-100 rounded-2xl p-6 mb-8">
+      <h4 class="text-sm font-semibold text-blue-800 mb-2 flex items-center gap-2"><i class="fa-solid fa-chart-line"></i> Impacto Operativo</h4>
+      <p class="text-sm text-slate-700 leading-relaxed">Desarrollo de un sistema integral basado en el patrón MVC para reemplazar el registro manual ofimático. La solución automatiza el control de ingresos y salidas, eliminando inconsistencias en los datos y optimizando directamente el tiempo de cálculo de planillas y haberes para el área contable.</p>
+    </div>
+    <div class="flex flex-wrap gap-2">
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">Java</span>
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">MySQL</span>
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">Patrón MVC</span>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- PROYECTO 3: MMORPG -->
+<div class="mb-20 fade-in">
+<div class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-all">
+  <div class="relative bg-slate-100 border-b border-slate-200">
+    <div class="img-carousel flex overflow-x-auto gap-0" id="mmorpg-carousel">
+      <img src="images/mmorpg/1.PNG" alt="MMORPG 1" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/mmorpg/2.PNG" alt="MMORPG 2" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/mmorpg/3.PNG" alt="MMORPG 3" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+    </div>
+    <button onclick="goToSlide('mmorpg-carousel','prev')" class="absolute left-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-left"></i></button>
+    <button onclick="goToSlide('mmorpg-carousel','next')" class="absolute right-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10 carousel-dots" data-carousel="mmorpg-carousel"></div>
+    <div class="absolute top-4 left-4 z-10">
+      <span class="px-3 py-1 bg-white/90 shadow-sm text-slate-700 text-xs font-semibold rounded-full">Modernización de Arquitectura</span>
+    </div>
+  </div>
+  <div class="flex gap-2 p-3 bg-slate-50 border-b border-slate-200 overflow-x-auto carousel-thumbs" data-carousel="mmorpg-carousel">
+    <img src="images/mmorpg/1.PNG" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-blue-600 opacity-100 cursor-pointer flex-shrink-0 transition-all hover:opacity-100">
+    <img src="images/mmorpg/2.PNG" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-transparent opacity-50 cursor-pointer flex-shrink-0 transition-all hover:opacity-80">
+    <img src="images/mmorpg/3.PNG" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-transparent opacity-50 cursor-pointer flex-shrink-0 transition-all hover:opacity-80">
+  </div>
+  <div class="p-8 lg:p-12">
+    <h3 class="text-2xl font-bold text-slate-900 mb-6">Refactorización Core — MMORPG Legacy (Deco Online)</h3>
+    <div class="grid md:grid-cols-3 gap-8 mb-8">
+      <div>
+        <h4 class="text-xs font-semibold text-blue-600 uppercase tracking-widest mb-3">Problema</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">Código fuente de 2003 incompatible con infraestructuras modernas. Capa de red y BD obsoletas.</p>
+      </div>
+      <div>
+        <h4 class="text-xs font-semibold text-blue-600 uppercase tracking-widest mb-3">Solución</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">Migración y refactorización del código fuente heredado (2003) a estándares modernos de C++23. Ingeniería inversa de binarios y reestructuración de lógicas de clases complejas.</p>
+      </div>
+      <div>
+        <h4 class="text-xs font-semibold text-blue-600 uppercase tracking-widest mb-3">Resultado</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">Integración de mecánicas avanzadas (clase Rain: orbes, libros, báculos) y entornos de despliegue/testing en servidores VPS de alta memoria.</p>
+      </div>
+    </div>
+    <div class="flex flex-wrap gap-2">
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">C++ Moderno</span>
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">Ingeniería Inversa</span>
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">Arquitectura de Redes</span>
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">Docker / SQL Server</span>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- PROYECTO 4: HELPDESK -->
+<div class="mb-20 fade-in">
+<div class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-all">
+  <div class="relative bg-slate-100 border-b border-slate-200">
+    <div class="img-carousel flex overflow-x-auto gap-0" id="helpdesk-carousel">
+      <img src="images/helpdesk/1_tickets.png" alt="Helpdesk Tickets" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/helpdesk/2_nuevo_ticket.png" alt="Helpdesk Nuevo" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/helpdesk/3_detalle.png" alt="Helpdesk Detalle" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+    </div>
+    <button onclick="goToSlide('helpdesk-carousel','prev')" class="absolute left-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-left"></i></button>
+    <button onclick="goToSlide('helpdesk-carousel','next')" class="absolute right-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10 carousel-dots" data-carousel="helpdesk-carousel"></div>
+    <div class="absolute top-4 left-4 z-10">
+      <span class="px-3 py-1 bg-white/90 shadow-sm text-slate-700 text-xs font-semibold rounded-full">Mesa de Ayuda</span>
+    </div>
+  </div>
+  <div class="flex gap-2 p-3 bg-slate-50 border-b border-slate-200 overflow-x-auto carousel-thumbs" data-carousel="helpdesk-carousel">
+    <img src="images/helpdesk/1_tickets.png" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-blue-600 opacity-100 cursor-pointer flex-shrink-0 transition-all hover:opacity-100">
+    <img src="images/helpdesk/2_nuevo_ticket.png" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-transparent opacity-50 cursor-pointer flex-shrink-0 transition-all hover:opacity-80">
+    <img src="images/helpdesk/3_detalle.png" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-transparent opacity-50 cursor-pointer flex-shrink-0 transition-all hover:opacity-80">
+  </div>
+  <div class="p-8 lg:p-12">
+    <h3 class="text-2xl font-bold text-slate-900 mb-6">Helpdesk On-Premise Universitario</h3>
+    <div class="grid md:grid-cols-3 gap-8 mb-8">
+      <div>
+        <h4 class="text-xs font-semibold text-blue-600 uppercase tracking-widest mb-3">Problema</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">Pérdida de trazabilidad en los requerimientos de soporte técnico y deficiente medición de tiempos de respuesta (SLA).</p>
+      </div>
+      <div>
+        <h4 class="text-xs font-semibold text-blue-600 uppercase tracking-widest mb-3">Solución</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">Desarrollo de una plataforma Java para gestión de tickets, asignación de agentes, manejo de estados y cálculo automatizado de tiempos SLA.</p>
+      </div>
+      <div>
+        <h4 class="text-xs font-semibold text-blue-600 uppercase tracking-widest mb-3">Resultado</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">Mejora directa en los tiempos de atención, categorización de incidentes y generación de reportes automáticos del área TI.</p>
+      </div>
+    </div>
+    <div class="flex flex-wrap gap-2">
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">Java Swing</span>
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">Patrón MVC</span>
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">Gestión SLA</span>
+    </div>
+  </div>
+</div>
+</div>
+
+<!-- PROYECTO 5: BIBLIOTECA -->
+<div class="mb-20 fade-in">
+<div class="bg-white border border-slate-200 rounded-3xl overflow-hidden shadow-lg hover:shadow-xl transition-all">
+  <div class="relative bg-slate-100 border-b border-slate-200">
+    <div class="img-carousel flex overflow-x-auto gap-0" id="biblioteca-carousel">
+      <img src="images/biblioteca/1_prestamos.png" alt="Biblioteca Préstamos" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/biblioteca/2_catalogo.png" alt="Biblioteca Catálogo" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+      <img src="images/biblioteca/3_lectores.png" alt="Biblioteca Lectores" class="w-full flex-shrink-0 h-[340px] object-cover cursor-pointer zoomable-img">
+    </div>
+    <button onclick="goToSlide('biblioteca-carousel','prev')" class="absolute left-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-left"></i></button>
+    <button onclick="goToSlide('biblioteca-carousel','next')" class="absolute right-4 top-[170px] -translate-y-1/2 w-11 h-11 rounded-full bg-white shadow-lg text-blue-900 flex items-center justify-center hover:bg-blue-50 transition-all z-10"><i class="fa-solid fa-chevron-right"></i></button>
+    <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex gap-2 z-10 carousel-dots" data-carousel="biblioteca-carousel"></div>
+    <div class="absolute top-4 left-4 z-10">
+      <span class="px-3 py-1 bg-white/90 shadow-sm text-slate-700 text-xs font-semibold rounded-full">Gestor de Inventario</span>
+    </div>
+  </div>
+  <div class="flex gap-2 p-3 bg-slate-50 border-b border-slate-200 overflow-x-auto carousel-thumbs" data-carousel="biblioteca-carousel">
+    <img src="images/biblioteca/1_prestamos.png" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-blue-600 opacity-100 cursor-pointer flex-shrink-0 transition-all hover:opacity-100">
+    <img src="images/biblioteca/2_catalogo.png" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-transparent opacity-50 cursor-pointer flex-shrink-0 transition-all hover:opacity-80">
+    <img src="images/biblioteca/3_lectores.png" alt="Thumb" class="w-16 h-11 object-cover rounded-md border-2 border-transparent opacity-50 cursor-pointer flex-shrink-0 transition-all hover:opacity-80">
+  </div>
+  <div class="p-8 lg:p-12">
+    <h3 class="text-2xl font-bold text-slate-900 mb-6">Gestor de Biblioteca BiblioSys</h3>
+    <div class="grid md:grid-cols-3 gap-8 mb-8">
+      <div>
+        <h4 class="text-xs font-semibold text-blue-600 uppercase tracking-widest mb-3">Problema</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">Inventario desorganizado, préstamos sin seguimiento e inconsistencia en los datos de lectores con morosidad.</p>
+      </div>
+      <div>
+        <h4 class="text-xs font-semibold text-blue-600 uppercase tracking-widest mb-3">Solución</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">Sistema transaccional en Java con fuerte enfoque en integridad referencial. Catálogo dinámico, control de stock y sistema automatizado de vencimientos/multas.</p>
+      </div>
+      <div>
+        <h4 class="text-xs font-semibold text-blue-600 uppercase tracking-widest mb-3">Resultado</h4>
+        <p class="text-sm text-slate-600 leading-relaxed">Eliminación de la pérdida de libros, gestión confiable de usuarios suspendidos y reportes precisos del catálogo de la institución.</p>
+      </div>
+    </div>
+    <div class="flex flex-wrap gap-2">
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">Java</span>
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">Bases de Datos</span>
+      <span class="px-3 py-1 bg-slate-100 border border-slate-200 rounded-lg text-xs font-medium text-slate-600">Transaccional</span>
+    </div>
+  </div>
+</div>
+
+</div>
+</section>
+
+<!-- SERVICIOS -->
+<section id="servicios" class="py-20 bg-slate-50">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-14 fade-in">
+  <p class="text-sm font-semibold text-blue-600 uppercase tracking-widest mb-4">Servicios</p>
+  <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Cómo puedo ayudar a tu negocio</h2>
+</div>
+<div class="grid md:grid-cols-3 gap-6 fade-in">
+  <div class="bg-white border border-slate-200 rounded-2xl p-8 shadow-sm hover:shadow-md transition-all">
+    <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5"><i class="fa-solid fa-cubes text-blue-600 text-xl"></i></div>
+    <h3 class="text-lg font-semibold text-slate-900 mb-3">Arquitectura de Soluciones</h3>
+    <p class="text-sm text-slate-500 leading-relaxed">Diseño de sistemas escalables y modelado de bases de datos para negocios, clínicas, instituciones académicas y emprendedores con operaciones reales.</p>
+  </div>
+  <div class="bg-white border border-slate-200 rounded-2xl p-8 shadow-sm hover:shadow-md transition-all">
+    <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5"><i class="fa-solid fa-code-branch text-blue-600 text-xl"></i></div>
+    <h3 class="text-lg font-semibold text-slate-900 mb-3">Modernización Legacy</h3>
+    <p class="text-sm text-slate-500 leading-relaxed">Refactorización de código heredado, migración de bases de datos y adaptación a infraestructuras modernas sin perder continuidad operativa.</p>
+  </div>
+  <div class="bg-white border border-slate-200 rounded-2xl p-8 shadow-sm hover:shadow-md transition-all">
+    <div class="w-12 h-12 rounded-xl bg-blue-50 flex items-center justify-center mb-5"><i class="fa-solid fa-gears text-blue-600 text-xl"></i></div>
+    <h3 class="text-lg font-semibold text-slate-900 mb-3">Automatización de Procesos</h3>
+    <p class="text-sm text-slate-500 leading-relaxed">Desarrollo e implementación de sistemas a medida para negocios e instituciones, eliminando cuellos de botella operativos y reduciendo tiempos, costos y errores humanos.</p>
+  </div>
+</div>
+</div>
+</section>
+
+<!-- STACK -->
+<section id="stack" class="py-20 bg-white">
+<div class="max-w-7xl mx-auto px-6">
+<div class="text-center mb-14 fade-in">
+  <p class="text-sm font-semibold text-blue-600 uppercase tracking-widest mb-4">Stack Tecnológico</p>
+  <h2 class="text-3xl sm:text-4xl font-bold text-slate-900">Herramientas que domino</h2>
+</div>
+<div class="grid grid-cols-2 sm:grid-cols-3 md:grid-cols-6 gap-4 fade-in">
+  <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 text-center hover:shadow-sm transition-all"><i class="fa-brands fa-java text-2xl text-slate-600 mb-2"></i><div class="text-xs text-slate-500 font-medium">Java</div></div>
+  <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 text-center hover:shadow-sm transition-all"><i class="fa-solid fa-copyright text-2xl text-slate-600 mb-2"></i><div class="text-xs text-slate-500 font-medium">C / C++</div></div>
+  <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 text-center hover:shadow-sm transition-all"><i class="fa-brands fa-php text-2xl text-slate-600 mb-2"></i><div class="text-xs text-slate-500 font-medium">PHP</div></div>
+  <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 text-center hover:shadow-sm transition-all"><i class="fa-brands fa-js text-2xl text-slate-600 mb-2"></i><div class="text-xs text-slate-500 font-medium">JavaScript</div></div>
+  <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 text-center hover:shadow-sm transition-all"><i class="fa-solid fa-database text-2xl text-slate-600 mb-2"></i><div class="text-xs text-slate-500 font-medium">MySQL / SQL Server</div></div>
+  <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 text-center hover:shadow-sm transition-all"><i class="fa-brands fa-docker text-2xl text-slate-600 mb-2"></i><div class="text-xs text-slate-500 font-medium">Docker</div></div>
+  <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 text-center hover:shadow-sm transition-all"><i class="fa-brands fa-git-alt text-2xl text-slate-600 mb-2"></i><div class="text-xs text-slate-500 font-medium">Git</div></div>
+  <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 text-center hover:shadow-sm transition-all"><i class="fa-brands fa-linux text-2xl text-slate-600 mb-2"></i><div class="text-xs text-slate-500 font-medium">Linux</div></div>
+  <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 text-center hover:shadow-sm transition-all"><i class="fa-solid fa-network-wired text-2xl text-slate-600 mb-2"></i><div class="text-xs text-slate-500 font-medium">Redes / TCP</div></div>
+  <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 text-center hover:shadow-sm transition-all"><i class="fa-solid fa-layer-group text-2xl text-slate-600 mb-2"></i><div class="text-xs text-slate-500 font-medium">MVC / Clean Arch</div></div>
+  <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 text-center hover:shadow-sm transition-all"><i class="fa-solid fa-server text-2xl text-slate-600 mb-2"></i><div class="text-xs text-slate-500 font-medium">Infraestructura</div></div>
+  <div class="bg-slate-50 border border-slate-200 rounded-xl p-5 text-center hover:shadow-sm transition-all"><i class="fa-solid fa-shield-halved text-2xl text-slate-600 mb-2"></i><div class="text-xs text-slate-500 font-medium">Seguridad</div></div>
+</div>
+</div>
+</section>
+
+<!-- CTA FINAL -->
+<section class="py-20 bg-slate-50">
+<div class="max-w-3xl mx-auto px-6 text-center fade-in">
+  <h2 class="text-3xl sm:text-4xl font-bold text-slate-900 mb-6">¿Tienes un proyecto crítico<br>que necesita solución?</h2>
+  <p class="text-lg text-slate-500 mb-10 max-w-xl mx-auto">Estoy disponible para evaluar requerimientos técnicos, desarrollar soluciones a medida y brindar consultoría para modernización de sistemas.</p>
+  <div class="flex flex-wrap justify-center gap-4">
+    <a href="mailto:josuecgabs@gmail.com" class="px-8 py-4 bg-blue-600 text-white font-semibold rounded-xl hover:bg-blue-700 transition-all flex items-center gap-2">
+      <i class="fa-solid fa-envelope"></i> josuecgabs@gmail.com
+    </a>
+    <a href="https://wa.me/51900682263" target="_blank" class="px-8 py-4 bg-white text-slate-700 font-medium border border-slate-200 rounded-xl hover:bg-slate-50 shadow-sm transition-all flex items-center gap-2">
+      <i class="fa-brands fa-whatsapp text-emerald-600"></i> WhatsApp
+    </a>
+  </div>
+</div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contacto" class="bg-white border-t border-slate-200 py-10">
+<div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row justify-between items-center gap-4">
+  <div class="text-sm text-slate-400">© 2023 – 2026 Josue Carbajal Gaspar. Todos los derechos reservados.</div>
+  <div class="flex items-center gap-4">
+    <a href="mailto:josuecgabs@gmail.com" class="text-slate-400 hover:text-blue-600 transition-colors" title="Email"><i class="fa-solid fa-envelope"></i></a>
+    <a href="https://wa.me/51900682263" target="_blank" class="text-slate-400 hover:text-emerald-600 transition-colors" title="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+    <a href="https://github.com/tu-usuario" target="_blank" class="text-slate-400 hover:text-blue-600 transition-colors" title="GitHub"><i class="fa-brands fa-github"></i></a>
+  </div>
+</div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div id="lightbox" class="fixed inset-0 z-[100] bg-black/80 backdrop-blur-sm hidden opacity-0 transition-opacity duration-300" style="display:none;">
+<button id="lb-close" class="absolute top-6 right-6 text-white hover:text-blue-400 text-4xl transition-colors z-10">&times;</button>
+<div class="flex items-center justify-center w-full h-full p-4">
+<img id="lb-img" src="" alt="Vista ampliada" class="max-w-[92%] max-h-[90vh] object-contain rounded-xl shadow-2xl transform scale-95 transition-transform duration-300">
+</div>
+</div>
+
+<script>
+// --- Carousel logic ---
+function getActiveIndex(carouselId) {
+  const el = document.getElementById(carouselId);
+  const w = el.querySelector('img').offsetWidth;
+  return Math.round(el.scrollLeft / w);
+}
+function goToSlide(carouselId, target) {
+  const el = document.getElementById(carouselId);
+  const imgs = el.querySelectorAll('img');
+  const w = imgs[0].offsetWidth;
+  let idx = getActiveIndex(carouselId);
+  if (target === 'next') idx = Math.min(idx + 1, imgs.length - 1);
+  else if (target === 'prev') idx = Math.max(idx - 1, 0);
+  else idx = target;
+  el.scrollTo({ left: idx * w, behavior: 'smooth' });
+}
+function updateCarouselUI(carouselId) {
+  const idx = getActiveIndex(carouselId);
+  // Update dots
+  document.querySelectorAll(`.carousel-dots[data-carousel="${carouselId}"] button`).forEach((dot, i) => {
+    dot.className = i === idx ? 'w-3 h-3 rounded-full bg-blue-600 shadow transition-all' : 'w-2.5 h-2.5 rounded-full bg-white/60 shadow transition-all hover:bg-white/80';
+  });
+  // Update thumbs
+  document.querySelectorAll(`.carousel-thumbs[data-carousel="${carouselId}"] img`).forEach((thumb, i) => {
+    thumb.className = thumb.className.replace(/border-(blue-600|transparent)/g, i === idx ? 'border-blue-600' : 'border-transparent').replace(/opacity-(100|50)/g, i === idx ? 'opacity-100' : 'opacity-50');
+  });
+}
+// Init dots & events
+document.querySelectorAll('.carousel-dots').forEach(container => {
+  const cId = container.dataset.carousel;
+  const count = document.getElementById(cId).querySelectorAll('img').length;
+  for (let i = 0; i < count; i++) {
+    const dot = document.createElement('button');
+    dot.className = i === 0 ? 'w-3 h-3 rounded-full bg-blue-600 shadow transition-all' : 'w-2.5 h-2.5 rounded-full bg-white/60 shadow transition-all hover:bg-white/80';
+    dot.onclick = () => goToSlide(cId, i);
+    container.appendChild(dot);
+  }
+  // Listen for scroll
+  document.getElementById(cId).addEventListener('scroll', () => updateCarouselUI(cId), { passive: true });
+});
+// Init thumb clicks
+document.querySelectorAll('.carousel-thumbs').forEach(container => {
+  const cId = container.dataset.carousel;
+  container.querySelectorAll('img').forEach((thumb, i) => {
+    thumb.addEventListener('click', () => goToSlide(cId, i));
+  });
+});
+
+// --- Lightbox ---
+const lb = document.getElementById('lightbox');
+const lbImg = document.getElementById('lb-img');
+document.querySelectorAll('.zoomable-img').forEach(img => {
+  img.addEventListener('click', () => {
+    lbImg.src = img.src;
+    lb.style.display = 'flex';
+    void lb.offsetWidth;
+    lb.classList.remove('opacity-0');
+    lbImg.classList.replace('scale-95','scale-100');
+    document.body.style.overflow = 'hidden';
+  });
+});
+function closeLb() {
+  lb.classList.add('opacity-0');
+  lbImg.classList.replace('scale-100','scale-95');
+  setTimeout(() => { lb.style.display = 'none'; lbImg.src = ''; document.body.style.overflow = ''; }, 300);
+}
+document.getElementById('lb-close').onclick = closeLb;
+lb.addEventListener('click', e => { if (e.target === lb || e.target === lb.querySelector('div')) closeLb(); });
+document.addEventListener('keydown', e => { if (e.key === 'Escape' && lb.style.display !== 'none') closeLb(); });
+
+// --- Scroll fade-in ---
+const obs = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if (e.isIntersecting) { e.target.classList.add('visible'); obs.unobserve(e.target); } });
+}, { threshold: 0.1 });
+document.querySelectorAll('.fade-in').forEach(el => obs.observe(el));
+</script>
